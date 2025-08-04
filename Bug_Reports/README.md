@@ -24,15 +24,6 @@ This folder contains documented software defects discovered during manual QA tes
 
 ---
 
-## Usage Guidelines
-
-- 📎 Attach screenshots and logs where relevant
-- 🔗 Reference related test cases from the `Test_Cases/` folder
-- 🛠 Keep the report status updated based on triage progress
-- 📋 Use bug reports to track QA coverage and guide release decisions
-
----
-
 ## 🗂️ Bug Report Field Descriptions
 
 | Field               | Description                                                             |
