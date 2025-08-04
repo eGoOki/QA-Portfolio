@@ -1,4 +1,4 @@
-# 🧪 QA Test Plan – Anonymized Demo Version
+# 🧪 QA Test Plan – Anonymized Version
 
 > ⚠️ **Note on References**
 > This document outlines the test approach, scope, environments, risks, stakeholders, and quality criteria used during the MVP phase of the `App` project. All internal references to company names, links, emails, domains, and repositories have been anonymized (e.g. `AnonCorp`, `anon@team.example.com`, `example.atlassian.net`, `github.com/anoncorp/app-repo`).  
