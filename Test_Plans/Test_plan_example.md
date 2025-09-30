@@ -22,8 +22,6 @@
 
 ## 📑 Table of Contents
 
-## 📑 Table of Contents
-
 1. [🎯 Stakeholders](#-stakeholders)
 2. [🔍 Project-Specific Impact to Testing](#-1-project-specific-impact-to-testing)
 3. [📦 Scope of Testing](#-2-scope-of-testing)
